@@ -24,7 +24,7 @@ def evaluar(nivel, experiencia):
 def sistema_ia(nombre, python, matematicas, experiencia=False):
     nivel = calcular_nivel(python, matematicas)
     resultado = evaluar(nivel, experiencia)
-    
+
 #RETORNO UN STRING CON EL NOMBRE DEL USUARIO, SU NIVEL CALCULADO Y EL RESULTADO DE LA EVALUACION
     return f"Usuario: {nombre} | Nivel: {nivel:.2f} | Resultado: {resultado}"
 
@@ -32,4 +32,4 @@ def sistema_ia(nombre, python, matematicas, experiencia=False):
 # Pruebas con keyword arguments
 print(sistema_ia(nombre="Jose", python=90, matematicas=95, experiencia=True))
 print(sistema_ia(nombre="Carlos", python=75, matematicas=70, experiencia=False))
-print(sistema_ia(nombre="Luis", python=50, matematicas=60, experiencia=False))
+print(sistema_ia(nombre="Luis", python=50, matematicas=60,))
